@@ -1,5 +1,6 @@
 fastapi
 uvicorn
+requests
 langgraph
 langchain-openai
 langchain-core
@@ -7,3 +8,7 @@ pydantic
 python-dotenv
 supabase
 stripe
+groq
+anthropic
+reportlab
+fpdf2
